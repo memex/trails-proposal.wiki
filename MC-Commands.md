@@ -9,3 +9,8 @@
 ###Query for entry
 
 `mcclient query 'SELECT * FROM memex.entries.* WHERE wki = http://memex.global/entries/1'`
+
+
+###Count entries
+
+`mcclient query 'SELECT MAX(counter) FROM memex.entries'`
