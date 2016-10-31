@@ -1,7 +1,7 @@
-#Convert JSON to newline-delimited format
+###Convert JSON to newline-delimited format
 
 `jq -c '' trail.json > trail.ndjson`
 
-#Publish JSON
+###Publish JSON
 
 `mcclient publish --idSelector 'id' memex.trails trail.ndjson`
