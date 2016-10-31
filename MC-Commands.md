@@ -5,3 +5,7 @@
 ###Publish JSON
 
 `mcclient publish --idSelector 'id' memex.entries entry.ndjson`
+
+###Query for entry
+
+`mcclient query 'SELECT * FROM memex.entries.* WHERE wki = http://memex.global/entries/1'`
