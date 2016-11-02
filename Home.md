@@ -1,1 +1,1 @@
-Welcome to the trails wiki!
+Welcome to the Memex wiki!
