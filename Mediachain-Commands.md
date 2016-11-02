@@ -4,13 +4,13 @@
 
 ###Publish JSON
 
-`mcclient publish --idSelector 'id' memex.entries entry.ndjson`
+`mcclient publish --idSelector 'id' memex.users.<userid>.entries entry.ndjson`
 
 ###Query for entry
 
-`mcclient query 'SELECT * FROM memex.entries.* WHERE wki = http://memex.global/entries/1'`
+`mcclient query 'SELECT * FROM memex.users.<userid>.entries.* WHERE wki = http://memex.global/users/<userid>/entries/1'`
 
 
 ###Count entries
 
-`mcclient query 'SELECT MAX(counter) FROM memex.entries'`
+`mcclient query 'SELECT MAX(counter) FROM memex.users.<userid>.entries'`
