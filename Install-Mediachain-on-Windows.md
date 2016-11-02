@@ -1,8 +1,8 @@
-#Install linux subsystem for windows
+##Install linux subsystem for windows
 
 https://github.com/mediachain/concat#running-on-windows-experimental
 
-#Obtain binaries
+##Obtain binaries
 
 I store these in `mnt/c/Users/[user]/mediachain`
 
@@ -24,14 +24,13 @@ tar -zxvf mcnode-linmcnode-linux-amd64.tgux-amd64.tg
 rm mcnode-linux-amd64.tg
 ```
 
-
-#Run mcnode
+##Run mcnode
 
 ```
 ./mcnode
 ```
 
-#Install Aleph
+##Install Aleph
 
 Install npm:
 
@@ -69,6 +68,8 @@ Go online:
 ```
 mcclient status online
 ```
+
+##Publish test file
 
 Get jq:
 
