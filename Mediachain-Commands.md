@@ -8,7 +8,7 @@
 
 ###Query for entry
 
-`mcclient query 'SELECT * FROM memex.users.<userid>.entries.* WHERE wki = http://memex.global/users/<userid>/entries/1'`
+`mcclient query 'SELECT * FROM memex.users.<userid>.entries.* WHERE wki = memex.global/users/<userid>/entries/1'`
 
 
 ###Count entries
